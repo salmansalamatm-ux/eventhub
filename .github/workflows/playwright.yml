@@ -23,9 +23,9 @@ on:
   # Allow manual runs from the GitHub Actions UI
   workflow_dispatch:
 
-concurrency:
-  group: playwright-${{ github.ref }}
-  cancel-in-progress: true
+#concurrency:
+#  group: playwright-${{ github.ref }}
+#  cancel-in-progress: true
 
 env:
   NODE_VERSION: '21.7.1'
